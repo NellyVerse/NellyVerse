@@ -59,17 +59,12 @@
   }
 
   .avatar {
-    width: 72px;
-    height: 72px;
+    display: block;
+    width: 120px;
+    height: 120px;
     margin: 0 auto var(--s-3);
-    background: var(--acid);
-    color: var(--ink);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 900;
-    font-size: 34px;
+    object-fit: cover;
+    border: 3px solid var(--acid);
   }
 
   .identity h1 {
@@ -309,7 +304,7 @@
 <div class="page">
 
   <div class="identity">
-    <div class="avatar">B</div>
+    <img class="avatar" src="images/bryce.webp" alt="Bryce in a red cap and dark gray shirt in front of a bookshelf" width="120" height="120">
     <h1>brycefromtheshelf</h1>
     <p>// co-founder, voices from the shelf</p>
   </div>
@@ -321,8 +316,8 @@
         <span class="link-main">
           <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 8.24H1.46V5.41h21.08v2.83zM1.46 10.81V24L12 18.11 22.54 24V10.81H1.46zM22.54 0H1.46v2.84h21.08V0z"/></svg>
           <span class="link-text">
-            <span class="link-title">Substack</span>
-            <span class="link-meta">the newsletter</span>
+            <span class="link-title">The Shelf Report</span>
+            <span class="link-meta">newsletter</span>
           </span>
         </span>
         <span class="link-arrow">↗</span>
@@ -353,16 +348,6 @@
           <span class="link-text">
             <span class="link-title">Collabs</span>
             <span class="link-meta">collabs@voicesfromtheshelf.com</span>
-          </span>
-        </span>
-        <span class="link-arrow">↗</span>
-      </a>
-      <a class="link-row" href="mailto:bryce@voicesfromtheshelf.com">
-        <span class="link-main">
-          <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-          <span class="link-text">
-            <span class="link-title">Email</span>
-            <span class="link-meta">bryce@voicesfromtheshelf.com</span>
           </span>
         </span>
         <span class="link-arrow">↗</span>
